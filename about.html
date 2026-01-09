@@ -64,16 +64,26 @@
                 </section>
                 
                 <div id="video-section" class="video-container">
-                    <iframe 
-                        width="100%" 
-                        height="400" 
-                        src="https://www.youtube.com/watch?si=MOVCOTHhmQkppanB&v=esSGd_mTDvE&feature=youtu.be" 
-                        title="Beauty Check Platform Presentation" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                        allowfullscreen
-                        loading="lazy"
-                    ></iframe>
+                    <!-- Video thumbnail with play button overlay -->
+                    <a href="https://www.youtube.com/watch?si=MOVCOTHhmQkppanB&v=esSGd_mTDvE&feature=youtu.be" target="_blank" rel="noopener noreferrer" class="video-link-wrapper">
+                        <div class="video-thumbnail">
+                            <img 
+                                src="https://img.youtube.com/vi/esSGd_mTDvE/maxresdefault.jpg" 
+                                alt="Beauty Check Platform Presentation Video Thumbnail"
+                                class="video-thumbnail-image"
+                                loading="lazy"
+                                onerror="this.src='https://img.youtube.com/vi/esSGd_mTDvE/hqdefault.jpg'"
+                            >
+                            <div class="play-button-overlay">
+                                <div class="play-button-large">
+                                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="40" cy="40" r="40" fill="rgba(255, 255, 255, 0.95)"/>
+                                        <path d="M32 24L32 56L56 40L32 24Z" fill="#ff6b9d"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
                     <p class="video-attribution">
                         Video provided by <a href="https://www.youtube.com/watch?si=MOVCOTHhmQkppanB&v=esSGd_mTDvE&feature=youtu.be" target="_blank" rel="noopener noreferrer">YouTube</a>
                     </p>
@@ -92,7 +102,7 @@
     </main>
 
     <footer class="main-footer" role="contentinfo">
-        <p>&copy; 2024 BEAUTY CHECK. All rights reserved.</p>
+        <p>&copy; 2026 BEAUTY CHECK.</p>
     </footer>
 
     <script src="script.js"></script>
